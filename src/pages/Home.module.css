@@ -1,0 +1,110 @@
+.homeBackground {
+  background-image: url("/home/background-home-desktop.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100vh;
+  padding: 50px;
+  padding-left: 50px;
+  padding-right: 50px;
+
+  /* background-color: blue; */
+}
+.homeSection {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-right: 50px;
+  padding-left: 50px;
+  margin: auto;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+.homeIntro {
+  width: 450px;
+  font-family: serif;
+  color: white;
+}
+.homeIntro .firstParagrap {
+  font-size: 20px;
+  line-height: 70px;
+  text-transform: uppercase;
+}
+.homeIntro .firstParagrap span {
+  font-size: 130px;
+}
+.homeIntro .homeParagraph {
+  font-size: 20px;
+  line-height: 30px;
+}
+.explore {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background-color: white;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.explore:hover {
+  border: 30px solid rgb(65, 61, 61);
+}
+@media (max-width: 476px) {
+  .homeBackground {
+    height: 112vh;
+    padding: 20px;
+    padding-top: 50px;
+    background-image: url("/home/background-home-mobile.jpg");
+  }
+  .homeSection {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+
+    flex-direction: column;
+
+    gap: 50px;
+  }
+  .homeIntro {
+    width: 300px;
+  }
+  .homeIntro .firstParagrap span {
+    font-size: 100px;
+  }
+  .explore {
+    width: 250px;
+    height: 250px;
+  }
+}
+
+@media (min-width: 477px) and (max-width: 1024px) {
+  .homeBackground {
+    height: 100vh;
+    padding: 20px;
+    padding-top: 50px;
+    background-image: url("/home/background-home-tablet.jpg");
+  }
+  .homeSection {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+    padding-left: 50px;
+
+    flex-direction: row;
+
+    /* gap: 50px; */
+  }
+  .homeIntro {
+    width: 300px;
+  }
+  .homeIntro .firstParagrap span {
+    font-size: 100px;
+  }
+  .explore {
+    width: 300px;
+    height: 300px;
+  }
+}

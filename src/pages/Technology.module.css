@@ -1,0 +1,145 @@
+.techBackground {
+  background-image: url("/technology/background-technology-desktop.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 120vh;
+  padding: 50px;
+  padding-left: 30px;
+  padding-right: 30px;
+}
+
+.techSection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+  font-family: serif;
+}
+.firstSection {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 50px;
+}
+.numberDiv {
+  display: flex;
+  flex-direction: column;
+
+  gap: 60px;
+}
+.numDiv {
+  border-radius: 50%;
+  color: white;
+  padding: 10px;
+  width: 50px;
+  height: 50px;
+  border: 1px solid white;
+  display: flex;
+  font-size: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.numDiv1 {
+  background-color: white;
+  color: black;
+}
+.vehicleInfo {
+  width: 500px;
+}
+.vehicleInfo h2 {
+  color: rgb(183, 181, 181);
+  font-size: 30px;
+  line-height: 70px;
+  text-transform: uppercase;
+}
+.vehicleInfo h2 span {
+  font-size: 70px;
+  color: white;
+}
+.vehicleInfo p {
+  color: white;
+  width: 450px;
+  line-height: 25px;
+}
+.launch {
+  color: white;
+  text-align: center;
+  text-transform: uppercase;
+  font-family: serif;
+  font-size: 20px;
+}
+
+@media (max-width: 476px) {
+  .techBackground {
+    background-image: url("/technology/background-technology-mobile.jpg");
+    padding: 20px;
+    padding-top: 50px;
+    height: 110vh;
+  }
+  .techSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 20px;
+    padding-top: 50px;
+    font-family: serif;
+  }
+  .firstSection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    order: 2;
+  }
+
+  .img {
+    width: 390px;
+    margin-left: -50px;
+    margin: 0;
+    order: 1;
+  }
+  .numberDiv {
+    display: flex;
+    flex-direction: row;
+
+    gap: 30px;
+  }
+  .numDiv {
+    border-radius: 50%;
+    color: white;
+    padding: 10px;
+    width: 25px;
+    height: 25px;
+    border: 1px solid white;
+    display: flex;
+    font-size: 20px;
+    justify-content: center;
+    align-items: center;
+  }
+  .vehicleInfo {
+    text-align: center;
+    width: 250px;
+  }
+  .vehicleInfo h2 {
+    color: rgb(183, 181, 181);
+    font-size: 18px;
+    line-height: 50px;
+    text-transform: uppercase;
+  }
+  .vehicleInfo h2 span {
+    font-size: 20px;
+    color: white;
+    text-align: center;
+  }
+  .vehicleInfo p {
+    color: white;
+    width: 250px;
+    text-align: center;
+    line-height: 25px;
+  }
+}

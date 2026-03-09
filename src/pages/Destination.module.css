@@ -1,0 +1,221 @@
+.destBackground {
+  background-image: url("/destination/background-destination-desktop.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 120vh;
+  padding: 50px;
+  padding-left: 30px;
+  padding-right: 30px;
+  /* background-color: blue; */
+}
+
+.destSection {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  padding-right: 50px;
+  padding-left: 50px;
+
+  color: rgb(185, 180, 180);
+  font-family: serif;
+}
+.section1 {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.destAlignment {
+  text-transform: uppercase;
+  font-size: 25px;
+}
+.destSection .divv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.destSection .lists {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+.destSection .lists li {
+  font-size: 15px;
+  text-transform: uppercase;
+}
+.destSection .lists li:hover {
+  text-decoration: underline;
+  text-underline-offset: 20px;
+  color: rgb(185, 180, 180);
+  animation: dropUnderLine 0.2s ease forwards;
+}
+.moonSection {
+  width: 450px;
+  font-family: serif;
+}
+.moonSection h1 {
+  font-size: 70px;
+  text-transform: uppercase;
+  color: white;
+}
+.lineHeight {
+  line-height: 30px;
+  color: rgb(185, 180, 180);
+}
+.straightLine {
+  border-bottom: 1px solid gray;
+}
+.distanceEst {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  text-align: center;
+}
+.distanceFont {
+  text-transform: uppercase;
+  font-size: 15px;
+  color: rgb(185, 180, 180);
+}
+.distanceNum {
+  font-size: 40px;
+}
+.lineHeight1 {
+  line-height: 5px;
+}
+
+.moonSection {
+  width: 450px;
+  font-family: serif;
+}
+.moonSection h1 {
+  font-size: 70px;
+  text-transform: uppercase;
+  color: white;
+}
+.lineHeight {
+  line-height: 30px;
+  color: rgb(185, 180, 180);
+}
+.straightLine {
+  border-bottom: 1px solid gray;
+}
+.distanceEst {
+  display: flex;
+  justify-content: space-between;
+}
+.distanceFont {
+  text-transform: uppercase;
+  font-size: 15px;
+  color: rgb(185, 180, 180);
+}
+.distanceNum {
+  font-size: 40px;
+}
+.lineHeight1 {
+  line-height: 5px;
+}
+@keyframes rotateSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.spaceShip {
+  animation: rotateSlow 120s linear infinite;
+}
+@keyframes dropUnderLine {
+  0% {
+    top: -20px;
+    opacity: 0;
+  }
+  80% {
+    top: calc(100% + 6px);
+    opacity: 0.5;
+  }
+  100% {
+    top: calc(100% + 20px);
+    opacity: 1;
+  }
+}
+
+/* mobile */
+
+@media (max-width: 476px) {
+  .destBackground {
+    padding: 20px;
+    padding-top: 50px;
+    height: 140vh;
+    background-image: url("/destination/background-destination-mobile.jpg");
+  }
+  .destSection {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+  .spaceShip {
+    width: 300px;
+    height: 300px;
+    animation: rotateSlow 120s linear infinite;
+  }
+  .moonSection {
+    width: 300px;
+  }
+  .moonSection h1 {
+    font-size: 50px;
+
+    text-align: center;
+  }
+  .destAlignment {
+    font-size: 20px;
+  }
+  .distanceEst {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    text-align: center;
+  }
+}
+
+@media (min-width: 477px) and (max-width: 1024px) {
+  .destBackground {
+    padding: 50px;
+    padding-top: 50px;
+    height: 100vh;
+    background-image: url("/destination/background-destination-tablet.jpg");
+  }
+  .spaceShip {
+    width: 300px;
+    height: 300px;
+    animation: rotateSlow 120s linear infinite;
+  }
+  .destSection {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    /* justify-content: space-around; */
+    align-items: center;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+    padding-left: 50px;
+  }
+  .moonSection {
+    width: 250px;
+  }
+  .lineHeight1 {
+    line-height: 30px;
+  }
+}

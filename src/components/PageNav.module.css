@@ -1,0 +1,42 @@
+.navPage {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+.straigntLine {
+  border-bottom: 0.5px solid gray;
+  width: 500px;
+  display: block;
+}
+
+.lineDiv {
+  display: flex;
+  align-items: center;
+}
+.iconButton {
+  background: none;
+  border: none;
+  display: none;
+}
+
+/* Tablet screen */
+@media (min-width: 477px) and (max-width: 1024px) {
+}
+
+/* mobile screen */
+@media (max-width: 476px) {
+  .straigntLine {
+    border-bottom: 0.5px solid gray;
+    width: 0px;
+    display: none;
+  }
+}
+
+@media (min-width: 477px) and (max-width: 1024px) {
+  .straigntLine {
+    border-bottom: 0.5px solid gray;
+    width: 50px;
+    display: block;
+  }
+}

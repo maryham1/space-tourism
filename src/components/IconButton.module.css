@@ -1,0 +1,13 @@
+.iconButton {
+  background: none;
+  border: none;
+  display: none;
+}
+@media (max-width: 476px) {
+  .iconButton {
+    background: none;
+    border: none;
+    display: block;
+    z-index: 1100;
+  }
+}
