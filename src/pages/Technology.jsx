@@ -87,7 +87,7 @@ function Technology() {
               />
               <img
                 src="/technology/image-launch-vehicle-portrait.jpg"
-                className={styles.img}
+                className={styles.img }
               />
             </picture>
           )}

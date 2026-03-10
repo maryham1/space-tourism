@@ -71,7 +71,24 @@
   font-family: serif;
   font-size: 20px;
 }
+.img {
+  animation: fadeIn 1s ease-in forwards;
+}
 
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transition: opacity 1s ease-in;
+  }
+  50% {
+    opacity: 0.5;
+    transition: opacity 1s ease-in;
+  }
+  100% {
+    opacity: 1;
+    transition: opacity 1s ease-in;
+  }
+}
 @media (max-width: 476px) {
   .techBackground {
     background-image: url("/technology/background-technology-mobile.jpg");
@@ -140,6 +157,59 @@
     color: white;
     width: 250px;
     text-align: center;
+    line-height: 25px;
+  }
+  .numDiv1 {
+    background-color: white;
+    color: black;
+  }
+}
+
+@media (min-width: 477px) and (max-width: 1024px) {
+  .techBackground {
+    background-image: url("/technology/background-technology-tablet.jpg");
+  }
+
+  .techSection {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    padding-top: 50px;
+    gap: 30px;
+    font-family: serif;
+  }
+  .firstSection {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+  }
+  .numberDiv {
+    display: flex;
+    flex-direction: column;
+
+    gap: 60px;
+  }
+
+  .img {
+    width: 300px;
+    height: 400px;
+
+    margin: 0;
+  }
+
+  .vehicleInfo {
+    width: 300px;
+  }
+
+  .vehicleInfo h2 span {
+    font-size: 30px;
+  }
+  .vehicleInfo p {
+    color: white;
+    width: 250px;
     line-height: 25px;
   }
 }
